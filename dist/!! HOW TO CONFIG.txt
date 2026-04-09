@@ -1,0 +1,64 @@
+OPEN THE MENU.EXE 
+APPLY WHEN YOU DO CHANGES
+PRESS START REMAPPER IF THE REMAPPER IS CLOSED
+PRESS RELOAD IF YOU HAVE THE REMAPPER OPEN AND PRESS START REMAPPER AGAIN
+
+
+
+
+TO EDIT THE CONFIG MANUALLY:
+
+1- OPEN CONFIG.INI FILE
+
+2- YOU WILL SEE ALL THE BINDS, CONFIG, MACROS
+
+3- FOR CHANGE A KEY: REEMPLACE THE KEY AND PUT THE ONE WITH THE NAME IT HAS IN THE KEY DICTIONARY
+
+4- FOR ADD A MORE THAN 1 KEY TO ONE BUTTON: PLACE A "," + "SPACE":
+                                EXAMPLE   x = R
+                                          x = R, F 
+
+5- TO EDIT CONTROLLER SENS: JUST CHANGE THE NUMBERS ON SENSIBILITY
+
+6- TURN OFF/ON A MACRO: REEMPLACE THE NUMBER 1 (ON) FOR 0 (OFF) 
+                                EXAMPLE: move_stick_down = 1 (THIS MEANS ON)
+                                         move_stick_down = 0 (THIS MEANS OFF)
+
+7- TO EDIT ANY MACRO VALUE (FOR BOOSTING AIM ASSIST OR OTHER STUFF)
+ JUST CHANGE THE VALUES 
+                                 EXAMPLE:
+                                 move_stick_down_amount = 0.10
+                                 move_stick_down_amount = 0.15   (THIS ONE REDUCE MORE THE RECOIL)
+
+curve_enabled = 1   TURN ON OFF IT
+curve_strength = 1.5    INCREASE MORE THE SPEED
+
+SCALE FACTOR:
+scaling_factor_x = 3.3    This is for 800DPI      
+scaling_factor_y = 3.3    This is for 800DPI
+
+smoothing_factor = 16     (SMOOTH FACTOR- ADD MORE SMOOTH ADD INPUT LAG)
+smoothing_enabled = 1    (ON / OFF)
+ 
+
+8- MACROS DICTIONARY
+move_stick_down  =   ANTI RECOIL
+dpad_up_delay    =   AUTO PING
+jitter           =   STICKY AIM (BOOST AIM ASSIST)
+double_press_y   =   YY MACRO
+sensitivity_toggle  =   PARACHUTE FIXER (INCREASE CONTROLLER SENS FOR PARACHUTE)
+auto_strafe      =   STRAFE A+D (LEFT TO RIGHT) (BOOST AIM ASSIST ROTATIONAL)
+
+9- POLAR AIM - enhance precision -
+polar_aim_enabled           =    activates Polar Aim.
+polar_aim_sensitivity       =   defines how much force will be applied in the adjustment.
+polar_aim_angular_step      =   controls the speed at which the joystick's angle changes.
+polar_aim_radius            =   determines the breadth of the movement around the joystick's center.
+polar_aim_direction         =   sets whether the adjustment will rotate clockwise or counterclockwise.
+
+10- TRACKING Assist
+tracking_assist_enabled     =    turns on the feature.
+tracking_assist_intensity   =    controls how aggressively the system will adjust the joystick to help keep your aim on target.
+
+11- EXCLUDED KEYS
+EXAMPLE: excluded_keys = "K, L, H, P"

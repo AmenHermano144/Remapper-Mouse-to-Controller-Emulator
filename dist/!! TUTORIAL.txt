@@ -1,0 +1,9 @@
+1. INSTALL BOTH DRIVERS INSIDE DRIVERS FOLDER
+ 1a. Install interception from Install.bat
+ 1b. Install NbusVigem from ViGEmBus_1.22.0.exe
+2. RESTART YOUR PC
+3. OPEN AS ADMIN Remapper.exe
+4. Right Shift is Unpause/Pause key (This means turn your mouse into a joystick)
+5. Config your game
+6. Config your mouse i recommend use 1600 DPI or more for your mouse because 800 DPI is kinda slow for aim assist
+7. Enjoy Playing
